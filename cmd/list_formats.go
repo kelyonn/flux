@@ -1,8 +1,8 @@
 package cmd
 
 import (
-	"github.com/kelyonnnn17/flux/internal/format"
-	"github.com/kelyonnnn17/flux/internal/ui"
+	"github.com/kelyonn/flux/internal/format"
+	"github.com/kelyonn/flux/internal/ui"
 	"github.com/spf13/cobra"
 )
 

@@ -45,7 +45,7 @@ Windows PowerShell:
 powershell -ExecutionPolicy Bypass -File .\scripts\install-go.ps1
 ```
 
-These scripts run `go install github.com/kelyonnnn17/flux@latest` and ensure Go's bin directory is in your user PATH.
+These scripts run `go install github.com/kelyonn/flux@latest` and ensure Go's bin directory is in your user PATH.
 
 ### macOS
 
@@ -133,7 +133,7 @@ make install BINDIR=$HOME/.local/bin
 Install package:
 
 ```sh
-go get github.com/kelyonnnn17/flux/pkg/flux
+go get github.com/kelyonn/flux/pkg/flux
 ```
 
 The library exposes:

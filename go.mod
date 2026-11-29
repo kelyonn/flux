@@ -1,4 +1,4 @@
-module github.com/kelyonnnn17/flux
+module github.com/kelyonn/flux
 
 go 1.24.2
 

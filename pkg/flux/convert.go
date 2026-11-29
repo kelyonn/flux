@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/kelyonnnn17/flux/internal/data"
-	"github.com/kelyonnnn17/flux/internal/engine"
-	docfmt "github.com/kelyonnnn17/flux/internal/format"
+	"github.com/kelyonn/flux/internal/data"
+	"github.com/kelyonn/flux/internal/engine"
+	docfmt "github.com/kelyonn/flux/internal/format"
 )
 
 // ConvertOptions controls conversion behavior for library users.

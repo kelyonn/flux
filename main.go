@@ -1,6 +1,6 @@
 package main
 
-import "github.com/kelyonnnn17/flux/cmd"
+import "github.com/kelyonn/flux/cmd"
 
 func main() {
 	cmd.Execute()

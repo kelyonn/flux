@@ -9,11 +9,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kelyonnnn17/flux/internal/data"
-	"github.com/kelyonnnn17/flux/internal/engine"
-	"github.com/kelyonnnn17/flux/internal/format"
-	"github.com/kelyonnnn17/flux/internal/spinner"
-	"github.com/kelyonnnn17/flux/internal/ui"
+	"github.com/kelyonn/flux/internal/data"
+	"github.com/kelyonn/flux/internal/engine"
+	"github.com/kelyonn/flux/internal/format"
+	"github.com/kelyonn/flux/internal/spinner"
+	"github.com/kelyonn/flux/internal/ui"
 	"github.com/spf13/cobra"
 )
 

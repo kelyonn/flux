@@ -231,4 +231,3 @@ func headersFromRows(rows []map[string]interface{}) []string {
 	sort.Strings(headers)
 	return headers
 }
-

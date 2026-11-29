@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-MODULE="github.com/kelyonnnn17/flux"
+MODULE="github.com/kelyonn/flux"
 PROFILE=""
 
 if ! command -v go >/dev/null 2>&1; then

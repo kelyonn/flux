@@ -1,5 +1,5 @@
 param(
-    [string]$Module = "github.com/kelyonnnn17/flux"
+    [string]$Module = "github.com/kelyonn/flux"
 )
 
 $ErrorActionPreference = "Stop"
